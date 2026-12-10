@@ -18,7 +18,7 @@ A good entry usually has at least one of these qualities:
 Please follow this exact format:
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Tag]` - Concise description of what makes it unusual.
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - Concise description of what makes it unusual.
 ```
 
 Rules:
@@ -49,7 +49,7 @@ Rules:
 请严格遵循以下格式：
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) `[Tag]` - 一句话简明说明项目内容及其特别之处。
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - 一句话简明说明项目内容及其特别之处。
 ```
 
 提交规范：

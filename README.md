@@ -32,62 +32,64 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 
 ## 🔤 Languages & Compilers
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Esoteric]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🔧 Hardware
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Hardware]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/hardware.svg" alt="Hardware" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## ⚙️ Systems & Runtimes
 
-- <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) `[Weirdly Useful]` - Runs packaged Windows Store (UWP) apps on Linux under Wine using native Windows components extracted from official Windows ISOs.
+- <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> - Runs packaged Windows Store (UWP) apps on Linux under Wine using native Windows components extracted from official Windows ISOs.
 
 ## 💻 CLI & Terminal
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[CLI]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🌐 Web & Browser
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Anti-Design]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/anti-design.svg" alt="Anti-Design" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🤖 AI
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[WTF]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🕹️ Retro & Nostalgia
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Retro]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/retro.svg" alt="Retro" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🎮 Games & Demos
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Game]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🎨 Digital Art & Misc
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Art]` - Short description of the project. -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ---
 
 ## 🏷️ Format & Tags
 
-Every entry follows this format (using the project's GitHub avatar or icon):
+Every entry follows this format (using the project's GitHub avatar and an SVG tag from [`assets/tags/`](assets/tags)):
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) `[Tag]` - Concise description of what the project does and why it is unusual.
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - Concise description of what the project does and why it is unusual.
 ```
 
 Common tags:
 
-| Tag | Meaning |
-| --- | --- |
-| `[Over-Engineered]` | Heavy engineering effort for an unusual or niche goal |
-| `[Esoteric]` | Obscure, cryptic, or intentionally unconventional |
-| `[Anti-Design]` | Intentionally breaks standard UI/UX conventions |
-| `[Hardware]` | Physical hardware mods, custom PCBs, or unusual peripherals |
-| `[Weirdly Useful]` | Sounds unconventional, but solves a real problem |
-| `[Art]` | Digital art, generative visuals, or interactive installations |
-| `[Retro]` | Vintage hardware/software ports or demakes |
-| `[WTF]` | Hard to categorize or completely unexpected |
+| Tag | File | Meaning |
+| --- | --- | --- |
+| <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> | `assets/tags/over-engineered.svg` | Heavy engineering effort for an unusual or niche goal |
+| <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> | `assets/tags/esoteric.svg` | Obscure, cryptic, or intentionally unconventional |
+| <img src="assets/tags/anti-design.svg" alt="Anti-Design" height="20" align="absmiddle" /> | `assets/tags/anti-design.svg` | Intentionally breaks standard UI/UX conventions |
+| <img src="assets/tags/hardware.svg" alt="Hardware" height="20" align="absmiddle" /> | `assets/tags/hardware.svg` | Physical hardware mods, custom PCBs, or unusual peripherals |
+| <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> | `assets/tags/weirdly-useful.svg` | Sounds unconventional, but solves a real problem |
+| <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> | `assets/tags/art.svg` | Digital art, generative visuals, or interactive installations |
+| <img src="assets/tags/retro.svg" alt="Retro" height="20" align="absmiddle" /> | `assets/tags/retro.svg` | Vintage hardware/software ports or demakes |
+| <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> | `assets/tags/wtf.svg` | Hard to categorize or completely unexpected |
+| <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> | `assets/tags/cli.svg` | Terminal or command-line project |
+| <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> | `assets/tags/game.svg` | Game or interactive demo |
 
 ## 🤝 Contributing
 
