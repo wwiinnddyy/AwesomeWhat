@@ -40,6 +40,7 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 
 ## ⚙️ Systems & Runtimes
 
+- <img src="https://github.com/Droid-VM.png?size=40" width="20" height="20" align="absmiddle" /> [DroidVM](https://github.com/Droid-VM/DroidVM) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> - Android virtual machine manager supporting Qualcomm Gunyah, MediaTek GenieZone, and Linux KVM hypervisors to run UEFI Linux and Windows VMs with GPU acceleration on a phone.
 - <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> - Runs packaged Windows Store (UWP) apps on Linux under Wine using native Windows components extracted from official Windows ISOs.
 
 ## 💻 CLI & Terminal
