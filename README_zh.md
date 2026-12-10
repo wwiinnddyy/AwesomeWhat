@@ -71,7 +71,7 @@
 
 ## 🎨 数字艺术与其他
 
-- <img src="https://github.com/jiafufang63-cpu.png?size=40" width="20" height="20" align="absmiddle" /> [DesktopDance](https://github.com/jiafufang63-cpu/DesktopDance) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> - 让桌面上的文件和软件图标随着电脑播放的音乐站起来跳舞、打篮球，退出后自动恢复原位，支持 macOS 与 Windows。
+- <img src="https://github.com/jiafufang63-cpu.png?size=40" width="20" height="20" align="absmiddle" /> [DesktopDance](https://github.com/jiafufang63-cpu/DesktopDance) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> - 让桌面的图标变成鸡哥打篮球
 
 ---
 
