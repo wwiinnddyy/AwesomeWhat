@@ -21,6 +21,7 @@
 - [💻 命令行与终端](#-命令行与终端)
 - [🌐 网页与浏览器](#-网页与浏览器)
 - [🤖 AI](#-ai)
+- [🗑️ AI Slop](#%EF%B8%8F-ai-slop)
 - [🕹️ 复古与怀旧](#%EF%B8%8F-复古与怀旧)
 - [🎮 游戏与演示](#-游戏与演示)
 - [🎨 数字艺术与其他](#-数字艺术与其他)
@@ -54,6 +55,10 @@
 ## 🤖 AI
 
 <!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+
+## 🗑️ AI Slop
+
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🕹️ 复古与怀旧
 
@@ -91,6 +96,7 @@
 | <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> | `assets/tags/wtf.svg` | 难以归类或完全出乎意料的项目 |
 | <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> | `assets/tags/cli.svg` | 命令行或终端项目 |
 | <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> | `assets/tags/game.svg` | 游戏或交互演示 |
+| <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> | `assets/tags/ai-slop.svg` | 批量生成、低质量或离谱的 AI 产物 |
 
 ## 🤝 如何贡献
 

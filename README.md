@@ -21,6 +21,7 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 - [💻 CLI & Terminal](#-cli--terminal)
 - [🌐 Web & Browser](#-web--browser)
 - [🤖 AI](#-ai)
+- [🗑️ AI Slop](#%EF%B8%8F-ai-slop)
 - [🕹️ Retro & Nostalgia](#%EF%B8%8F-retro--nostalgia)
 - [🎮 Games & Demos](#-games--demos)
 - [🎨 Digital Art & Misc](#-digital-art--misc)
@@ -54,6 +55,10 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 ## 🤖 AI
 
 <!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - Short description of the project. -->
+
+## 🗑️ AI Slop
+
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> - Short description of the project. -->
 
 ## 🕹️ Retro & Nostalgia
 
@@ -91,6 +96,7 @@ Common tags:
 | <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> | `assets/tags/wtf.svg` | Hard to categorize or completely unexpected |
 | <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> | `assets/tags/cli.svg` | Terminal or command-line project |
 | <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> | `assets/tags/game.svg` | Game or interactive demo |
+| <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> | `assets/tags/ai-slop.svg` | Low-effort, mass-generated, or absurd AI slop |
 
 ## 🤝 Contributing
 
