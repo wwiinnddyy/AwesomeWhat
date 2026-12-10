@@ -71,7 +71,7 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 
 ## 🎨 Digital Art & Misc
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> - Short description of the project. -->
+- <img src="https://github.com/jiafufang63-cpu.png?size=40" width="20" height="20" align="absmiddle" /> [DesktopDance](https://github.com/jiafufang63-cpu/DesktopDance) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> - Assembles your desktop file and app icons into an animated figure that dances and plays basketball to your computer's music without modifying your files.
 
 ---
 
