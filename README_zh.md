@@ -42,6 +42,7 @@
 ## ⚙️ 系统与运行时
 
 - <img src="https://github.com/Droid-VM.png?size=40" width="20" height="20" align="absmiddle" /> [DroidVM](https://github.com/Droid-VM/DroidVM) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> - 支持高通 Gunyah、联发科 GenieZone 与 Linux KVM 硬件虚拟化的 Android 虚拟机管理器，可在手机上以 UEFI 启动 Linux 或 Windows 并支持 GPU 加速与外接投屏。
+- <img src="https://github.com/HelloWRC.png?size=40" width="20" height="20" align="absmiddle" /> [OhMyLockScreen](https://github.com/HelloWRC/OhMyLockScreen) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> - 基于 .NET 10 + UWP 构建的 Windows 11 锁屏自定义工具，无需替换系统文件或注入系统进程即可自定义锁屏组件与动态壁纸。
 - <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> - 通过从官方 Windows ISO 提取原生系统组件给 Wine 使用，实现在 Linux 上运行打包版 Windows Store (UWP) 应用的实验性项目。
 
 ## 💻 命令行与终端
