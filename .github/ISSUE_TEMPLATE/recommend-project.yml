@@ -1,0 +1,61 @@
+name: Recommend a Bizarre Project / 推荐猎奇项目
+description: Suggest a weird, over-engineered, or mind-bending project for Awesome What.
+title: "[Recommend] "
+labels: ["recommendation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for recommending a project! Please fill out the details below.
+        感谢推荐猎奇项目！请填写以下信息。
+
+  - type: input
+    id: name
+    attributes:
+      label: Project Name / 项目名称
+      placeholder: e.g. RockStar, DOOM on a Pregnancy Test
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Project URL / 项目链接
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested Category / 建议分类
+      options:
+        - Languages & Compilers (编程语言与编译器)
+        - Hardware (硬件)
+        - Systems & Runtimes (系统与运行时)
+        - CLI & Terminal (命令行与终端)
+        - Web & Browser (网页与浏览器)
+        - AI (AI)
+        - Retro & Nostalgia (复古与怀旧)
+        - Games & Demos (游戏与演示)
+        - Digital Art & Misc (数字艺术与其他)
+    validations:
+      required: true
+
+  - type: input
+    id: tag
+    attributes:
+      label: Suggested Tag / 建议标签
+      description: "e.g. [Over-Engineered], [Esoteric], [Anti-Design], [Hardware], [Weirdly Useful], [Art], [Retro], [WTF]"
+      placeholder: "[WTF]"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Why is it bizarre? / 它猎奇在哪里？
+      description: Give a short one-line description (English and/or Chinese).
+      placeholder: A brief explanation of what makes this project wonderfully weird.
+    validations:
+      required: true
