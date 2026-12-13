@@ -13,6 +13,28 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 
 ---
 
+## 🧪 Card Style Preview (temporary)
+
+> Comparing project card styles, all using [dotkt](https://github.com/tmyt/dotkt) as the sample. This section will be removed once a style is chosen.
+
+### A. GitHub official social preview (language bar, contributors, issues, stars, forks)
+
+<a href="https://github.com/tmyt/dotkt"><img src="https://opengraph.githubassets.com/1/tmyt/dotkt" alt="dotkt" width="480" /></a>
+
+### B. github-readme-stats pin card (description, main language, stars, forks)
+
+<a href="https://github.com/tmyt/dotkt"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tmyt&repo=dotkt&show_owner=true" alt="dotkt" /></a>
+
+### C. List line + dynamic shields.io badges (stars, last commit, monthly commits, contributors, top language)
+
+- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="https://skillicons.dev/icons?i=cs,kotlin" height="20" align="absmiddle" /> - Kotlin-to-.NET compiler built by vibe coding with Claude and Codex.<br/>
+  ![Stars](https://img.shields.io/github/stars/tmyt/dotkt?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/tmyt/dotkt?style=flat-square) ![Commit activity](https://img.shields.io/github/commit-activity/m/tmyt/dotkt?style=flat-square) ![Contributors](https://img.shields.io/github/contributors/tmyt/dotkt?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/tmyt/dotkt?style=flat-square)
+
+### D. Star history chart (per project)
+
+<a href="https://star-history.com/#tmyt/dotkt&Date"><img src="https://api.star-history.com/svg?repos=tmyt/dotkt&type=Date" alt="Star History" width="480" /></a>
+
+---
 ## 📚 Contents
 
 - [🔤 Languages & Compilers](#-languages--compilers)
