@@ -34,6 +34,7 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 ## 🔤 Languages & Compilers
 
 <!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> - Short description of the project. -->
+- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> - Kotlin-to-.NET compiler that reuses the official Kotlin frontend and replaces the backend with a Kotlin IR to CIL pipeline, built by vibe coding with Claude and Codex.
 
 ## 🔧 Hardware
 

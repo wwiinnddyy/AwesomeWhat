@@ -34,6 +34,7 @@
 ## 🔤 编程语言与编译器
 
 <!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> - 复用官方 Kotlin 前端、自研 Kotlin IR 到 CIL 后端的 Kotlin → .NET 编译器，由作者与 Claude、Codex 通过 vibe coding 完成。
 
 ## 🔧 硬件
 
