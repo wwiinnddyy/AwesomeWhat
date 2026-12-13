@@ -36,7 +36,7 @@ A curated list of bizarre, over-engineered, and unconventional projects from aro
 
 <!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - Short description of the project.<br/>
   ![Stars](https://img.shields.io/github/stars/owner/repo?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square) ![Commit activity](https://img.shields.io/github/commit-activity/m/owner/repo?style=flat-square) ![Contributors](https://img.shields.io/github/contributors/owner/repo?style=flat-square) -->
-- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs,kotlin" alt="C# / Kotlin" title="C# / Kotlin" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" title=".NET" height="20" align="absmiddle" /> - Kotlin-to-.NET compiler that reuses the official Kotlin frontend and replaces the backend with a Kotlin IR to CIL pipeline, built by vibe coding with Claude and Codex.<br/>
+- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs,kotlin" alt="C# / Kotlin" title="C# / Kotlin" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" title=".NET" height="20" align="absmiddle" /> <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Claude" title="Claude" height="20" align="absmiddle" /> <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/codex-color.svg" alt="Codex" title="Codex" height="20" align="absmiddle" /> - Kotlin-to-.NET compiler that reuses the official Kotlin frontend and replaces the backend with a Kotlin IR to CIL pipeline, built by vibe coding with Claude and Codex.<br/>
   ![Stars](https://img.shields.io/github/stars/tmyt/dotkt?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/tmyt/dotkt?style=flat-square) ![Commit activity](https://img.shields.io/github/commit-activity/m/tmyt/dotkt?style=flat-square) ![Contributors](https://img.shields.io/github/contributors/tmyt/dotkt?style=flat-square)
 
 ## 🔧 Hardware
@@ -142,6 +142,24 @@ After the theme tag, show the main language(s) and the platform(s) with one [Ski
 | <img src="https://skillicons.dev/icons?i=android" alt="Android" height="20" align="absmiddle" /> Android | `android` |
 | <img src="https://skillicons.dev/icons?i=html" alt="Web" height="20" align="absmiddle" /> Web | `html` |
 | <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" height="20" align="absmiddle" /> .NET | `dotnet` |
+
+### AI assistance (optional)
+
+If a project was built with AI tools, add [LobeHub Icons](https://github.com/lobehub/lobe-icons) after the platform icons, using the pinned CDN path `https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/<id>.svg` (prefer the `-color` variants so they stay visible in dark mode).
+
+| Tool | Icon id |
+| --- | --- |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Claude" title="Claude" height="20" align="absmiddle" /> Claude | `claude-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claudecode-color.svg" alt="Claude Code" title="Claude Code" height="20" align="absmiddle" /> Claude Code | `claudecode-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/codex-color.svg" alt="Codex" title="Codex" height="20" align="absmiddle" /> Codex | `codex-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" alt="Gemini" title="Gemini" height="20" align="absmiddle" /> Gemini | `gemini-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/geminicli-color.svg" alt="Gemini CLI" title="Gemini CLI" height="20" align="absmiddle" /> Gemini CLI | `geminicli-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg" alt="Antigravity" title="Antigravity" height="20" align="absmiddle" /> Antigravity | `antigravity-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/copilot-color.svg" alt="Copilot" title="Copilot" height="20" align="absmiddle" /> Copilot | `copilot-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepseek-color.svg" alt="DeepSeek" title="DeepSeek" height="20" align="absmiddle" /> DeepSeek | `deepseek-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/kimi-color.svg" alt="Kimi" title="Kimi" height="20" align="absmiddle" /> Kimi | `kimi-color` |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg" alt="Qwen" title="Qwen" height="20" align="absmiddle" /> Qwen | `qwen-color` |
+
 
 ## 🤝 Contributing
 

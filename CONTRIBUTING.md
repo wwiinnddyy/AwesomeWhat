@@ -30,6 +30,7 @@ Rules:
 5. If possible, update both `README.md` (English) and `README_zh.md` (Chinese)—or mention in your PR if you only edited one.
 6. Ensure there are no trailing spaces or broken links.
 7. After the tag, add icons for the main language(s) and platform(s) using Skill Icons (see "Languages & Platforms" in `README.md`).
+8. Optional: if the project was built with AI tools, add LobeHub Icons after the platform icons (see "AI assistance" in `README.md`).
 
 ---
 
@@ -62,3 +63,4 @@ Rules:
 4. 尽量同时更新 `README.md`（英文）和 `README_zh.md`（中文）；如果只熟悉其中一种语言，也可以在 PR 中说明。
 5. 提交前请检查链接是否有效，且没有多余的尾随空格。
 6. 在标签之后，用 Skill Icons 标注主要开发语言与运行平台（见 `README_zh.md` 的“开发语言与平台”）。
+7. 可选：如果项目借助 AI 工具开发，在平台图标之后用 LobeHub Icons 标注（见 `README_zh.md` 的「AI 参与」）。
