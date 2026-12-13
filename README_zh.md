@@ -34,46 +34,46 @@
 
 ## 🔤 编程语言与编译器
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
-- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/langs/kotlin.svg" alt="Kotlin" height="20" align="absmiddle" /> <img src="assets/platforms/cross-platform.svg" alt="Cross-platform" height="20" align="absmiddle" /> - 复用官方 Kotlin 前端、自研 Kotlin IR 到 CIL 后端的 Kotlin → .NET 编译器，由作者与 Claude、Codex 通过 vibe coding 完成。
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/esoteric.svg" alt="Esoteric" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+- <img src="https://github.com/tmyt.png?size=40" width="20" height="20" align="absmiddle" /> [dotkt](https://github.com/tmyt/dotkt) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs,kotlin" alt="C# / Kotlin" title="C# / Kotlin" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" title=".NET" height="20" align="absmiddle" /> - 复用官方 Kotlin 前端、自研 Kotlin IR 到 CIL 后端的 Kotlin → .NET 编译器，由作者与 Claude、Codex 通过 vibe coding 完成。
 
 ## 🔧 硬件
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/hardware.svg" alt="Hardware" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/hardware.svg" alt="Hardware" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## ⚙️ 系统与运行时
 
-- <img src="https://github.com/Droid-VM.png?size=40" width="20" height="20" align="absmiddle" /> [DroidVM](https://github.com/Droid-VM/DroidVM) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="assets/langs/java.svg" alt="Java" height="20" align="absmiddle" /> <img src="assets/langs/cpp.svg" alt="C++" height="20" align="absmiddle" /> <img src="assets/platforms/android.svg" alt="Android" height="20" align="absmiddle" /> - 支持高通 Gunyah、联发科 GenieZone 与 Linux KVM 硬件虚拟化的 Android 虚拟机管理器，可在手机上以 UEFI 启动 Linux 或 Windows 并支持 GPU 加速与外接投屏。
-- <img src="https://github.com/HelloWRC.png?size=40" width="20" height="20" align="absmiddle" /> [OhMyLockScreen](https://github.com/HelloWRC/OhMyLockScreen) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 基于 .NET 10 + UWP 构建的 Windows 11 锁屏自定义工具，无需替换系统文件或注入系统进程即可自定义锁屏组件与动态壁纸。
-- <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> <img src="assets/langs/c.svg" alt="C" height="20" align="absmiddle" /> <img src="assets/platforms/linux.svg" alt="Linux" height="20" align="absmiddle" /> - 通过从官方 Windows ISO 提取原生系统组件给 Wine 使用，实现在 Linux 上运行打包版 Windows Store (UWP) 应用的实验性项目。
+- <img src="https://github.com/Droid-VM.png?size=40" width="20" height="20" align="absmiddle" /> [DroidVM](https://github.com/Droid-VM/DroidVM) <img src="assets/tags/over-engineered.svg" alt="Over-Engineered" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=java,cpp" alt="Java / C++" title="Java / C++" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=android" alt="Android" title="Android" height="20" align="absmiddle" /> - 支持高通 Gunyah、联发科 GenieZone 与 Linux KVM 硬件虚拟化的 Android 虚拟机管理器，可在手机上以 UEFI 启动 Linux 或 Windows 并支持 GPU 加速与外接投屏。
+- <img src="https://github.com/HelloWRC.png?size=40" width="20" height="20" align="absmiddle" /> [OhMyLockScreen](https://github.com/HelloWRC/OhMyLockScreen) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 基于 .NET 10 + UWP 构建的 Windows 11 锁屏自定义工具，无需替换系统文件或注入系统进程即可自定义锁屏组件与动态壁纸。
+- <img src="https://github.com/designgears.png?size=40" width="20" height="20" align="absmiddle" /> [wine-uwp](https://github.com/designgears/wine-uwp) <img src="assets/tags/weirdly-useful.svg" alt="Weirdly Useful" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" height="20" align="absmiddle" /> - 通过从官方 Windows ISO 提取原生系统组件给 Wine 使用，实现在 Linux 上运行打包版 Windows Store (UWP) 应用的实验性项目。
 
 ## 💻 命令行与终端
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/cli.svg" alt="CLI" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🌐 网页与浏览器
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/anti-design.svg" alt="Anti-Design" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/anti-design.svg" alt="Anti-Design" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🤖 AI
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🗑️ AI Slop
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/ai-slop.svg" alt="AI Slop" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🕹️ 复古与怀旧
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/retro.svg" alt="Retro" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/retro.svg" alt="Retro" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🎮 游戏与演示
 
-<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
+<!-- - <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/game.svg" alt="Game" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 简明介绍项目内容及其特别之处。 -->
 
 ## 🎨 数字艺术与其他
 
-- <img src="https://github.com/jiafufang63-cpu.png?size=40" width="20" height="20" align="absmiddle" /> [DesktopDance](https://github.com/jiafufang63-cpu/DesktopDance) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/langs/swift.svg" alt="Swift" height="20" align="absmiddle" /> <img src="assets/platforms/macos.svg" alt="macOS" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 让桌面的图标变成鸡哥打篮球
+- <img src="https://github.com/jiafufang63-cpu.png?size=40" width="20" height="20" align="absmiddle" /> [DesktopDance](https://github.com/jiafufang63-cpu/DesktopDance) <img src="assets/tags/art.svg" alt="Art" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs,swift" alt="C# / Swift" title="C# / Swift" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=apple,windows" alt="macOS / Windows" title="macOS / Windows" height="20" align="absmiddle" /> - 让桌面的图标变成鸡哥打篮球
 
 ---
 
@@ -82,7 +82,7 @@
 每条收录项目统一使用如下格式（附带 GitHub 头像图标和 [`assets/tags/`](assets/tags) 中的 SVG 标签）：
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 一句话简明说明项目内容及其特别之处。
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="20" align="absmiddle" /> <img src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" height="20" align="absmiddle" /> - 一句话简明说明项目内容及其特别之处。
 ```
 
 常用标签参考：
@@ -103,32 +103,31 @@
 
 ## 🧩 开发语言与平台
 
-在标签之后，依次标注项目的主要开发语言（最多 3 个）和运行平台。徽章位于 [ssets/langs/](assets/langs) 与 [ssets/platforms/](assets/platforms)；需要新增时，编辑 [scripts/gen-badges.ps1](scripts/gen-badges.ps1) 后重新运行即可。
+在主题标签之后，用 [Skill Icons](https://github.com/tandpfun/skill-icons) 图标标注主要开发语言和运行平台（`https://skillicons.dev/icons?i=<id>`，多个图标用逗号连接，如 `i=cs,swift`）。全部可用 id 见 [Skill Icons 图标列表](https://github.com/tandpfun/skill-icons#icons-list)。
 
-| 开发语言 | 文件 |
+| 开发语言 | 图标 id |
 | --- | --- |
-| <img src="assets/langs/c.svg" alt="C" height="20" align="absmiddle" /> | `assets/langs/c.svg` |
-| <img src="assets/langs/cpp.svg" alt="C++" height="20" align="absmiddle" /> | `assets/langs/cpp.svg` |
-| <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> | `assets/langs/csharp.svg` |
-| <img src="assets/langs/java.svg" alt="Java" height="20" align="absmiddle" /> | `assets/langs/java.svg` |
-| <img src="assets/langs/kotlin.svg" alt="Kotlin" height="20" align="absmiddle" /> | `assets/langs/kotlin.svg` |
-| <img src="assets/langs/swift.svg" alt="Swift" height="20" align="absmiddle" /> | `assets/langs/swift.svg` |
-| <img src="assets/langs/rust.svg" alt="Rust" height="20" align="absmiddle" /> | `assets/langs/rust.svg` |
-| <img src="assets/langs/python.svg" alt="Python" height="20" align="absmiddle" /> | `assets/langs/python.svg` |
-| <img src="assets/langs/javascript.svg" alt="JavaScript" height="20" align="absmiddle" /> | `assets/langs/javascript.svg` |
-| <img src="assets/langs/typescript.svg" alt="TypeScript" height="20" align="absmiddle" /> | `assets/langs/typescript.svg` |
-| <img src="assets/langs/go.svg" alt="Go" height="20" align="absmiddle" /> | `assets/langs/go.svg` |
-| <img src="assets/langs/shell.svg" alt="Shell" height="20" align="absmiddle" /> | `assets/langs/shell.svg` |
+| <img src="https://skillicons.dev/icons?i=c" alt="C" height="20" align="absmiddle" /> C | `c` |
+| <img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="20" align="absmiddle" /> C++ | `cpp` |
+| <img src="https://skillicons.dev/icons?i=cs" alt="C#" height="20" align="absmiddle" /> C# | `cs` |
+| <img src="https://skillicons.dev/icons?i=java" alt="Java" height="20" align="absmiddle" /> Java | `java` |
+| <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" height="20" align="absmiddle" /> Kotlin | `kotlin` |
+| <img src="https://skillicons.dev/icons?i=swift" alt="Swift" height="20" align="absmiddle" /> Swift | `swift` |
+| <img src="https://skillicons.dev/icons?i=rust" alt="Rust" height="20" align="absmiddle" /> Rust | `rust` |
+| <img src="https://skillicons.dev/icons?i=py" alt="Python" height="20" align="absmiddle" /> Python | `py` |
+| <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="20" align="absmiddle" /> JavaScript | `js` |
+| <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="20" align="absmiddle" /> TypeScript | `ts` |
+| <img src="https://skillicons.dev/icons?i=go" alt="Go" height="20" align="absmiddle" /> Go | `go` |
+| <img src="https://skillicons.dev/icons?i=bash" alt="Shell" height="20" align="absmiddle" /> Shell | `bash` |
 
-| 平台 | 文件 |
+| 平台 | 图标 id |
 | --- | --- |
-| <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> | `assets/platforms/windows.svg` |
-| <img src="assets/platforms/linux.svg" alt="Linux" height="20" align="absmiddle" /> | `assets/platforms/linux.svg` |
-| <img src="assets/platforms/macos.svg" alt="macOS" height="20" align="absmiddle" /> | `assets/platforms/macos.svg` |
-| <img src="assets/platforms/android.svg" alt="Android" height="20" align="absmiddle" /> | `assets/platforms/android.svg` |
-| <img src="assets/platforms/ios.svg" alt="iOS" height="20" align="absmiddle" /> | `assets/platforms/ios.svg` |
-| <img src="assets/platforms/web.svg" alt="Web" height="20" align="absmiddle" /> | `assets/platforms/web.svg` |
-| <img src="assets/platforms/cross-platform.svg" alt="Cross-platform" height="20" align="absmiddle" /> | `assets/platforms/cross-platform.svg` |
+| <img src="https://skillicons.dev/icons?i=windows" alt="Windows" height="20" align="absmiddle" /> Windows | `windows` |
+| <img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="20" align="absmiddle" /> Linux | `linux` |
+| <img src="https://skillicons.dev/icons?i=apple" alt="macOS" height="20" align="absmiddle" /> macOS | `apple` |
+| <img src="https://skillicons.dev/icons?i=android" alt="Android" height="20" align="absmiddle" /> Android | `android` |
+| <img src="https://skillicons.dev/icons?i=html" alt="Web" height="20" align="absmiddle" /> Web | `html` |
+| <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" height="20" align="absmiddle" /> .NET | `dotnet` |
 
 ## 🤝 如何贡献
 
