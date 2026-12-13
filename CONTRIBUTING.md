@@ -18,7 +18,7 @@ A good entry usually has at least one of these qualities:
 Please follow this exact format:
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - Concise description of what makes it unusual.
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [Project Name](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - Concise description of what makes it unusual.
 ```
 
 Rules:
@@ -28,6 +28,7 @@ Rules:
 4. Keep entries sorted alphabetically within each category (or append cleanly if unsure).
 5. If possible, update both `README.md` (English) and `README_zh.md` (Chinese)—or mention in your PR if you only edited one.
 6. Ensure there are no trailing spaces or broken links.
+7. After the tag, add the main language badge(s) (up to 3) and platform badge(s) from `assets/langs/` and `assets/platforms/`. If one is missing, add it in `scripts/gen-badges.ps1` and re-run the script.
 
 ---
 
@@ -49,7 +50,7 @@ Rules:
 请严格遵循以下格式：
 
 ```markdown
-- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> - 一句话简明说明项目内容及其特别之处。
+- <img src="https://github.com/owner.png?size=40" width="20" height="20" align="absmiddle" /> [项目名称](https://github.com/owner/repo) <img src="assets/tags/wtf.svg" alt="WTF" height="20" align="absmiddle" /> <img src="assets/langs/csharp.svg" alt="C#" height="20" align="absmiddle" /> <img src="assets/platforms/windows.svg" alt="Windows" height="20" align="absmiddle" /> - 一句话简明说明项目内容及其特别之处。
 ```
 
 提交规范：
@@ -58,3 +59,4 @@ Rules:
 3. 标签优先使用 `README_zh.md` 中列出的常用标签（如 `[Over-Engineered]`、`[Esoteric]`、`[Anti-Design]`、`[Hardware]`、`[Weirdly Useful]`、`[Art]`、`[Retro]`、`[WTF]`）。
 4. 尽量同时更新 `README.md`（英文）和 `README_zh.md`（中文）；如果只熟悉其中一种语言，也可以在 PR 中说明。
 5. 提交前请检查链接是否有效，且没有多余的尾随空格。
+6. 在标签之后标注主要开发语言（最多 3 个）和运行平台徽章，位于 `assets/langs/` 与 `assets/platforms/`；缺少时请在 `scripts/gen-badges.ps1` 中补充并重新运行脚本。
